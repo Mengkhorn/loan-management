@@ -1,0 +1,23 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:loandb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driverClassName: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+server:
+  port: 8080
+jwt:
+  secret: k7I4uZ0CoxrIrpSt9lZWB2Y6Gq3J3H4O2c6saVQG5E8=
+  expiration: 86400000 # 1 day in ms
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
